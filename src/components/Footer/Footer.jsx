@@ -1,4 +1,4 @@
-import { Box, Typography, Link, IconButton } from "@mui/material";
+import { Box, Typography, IconButton } from "@mui/material";
 import GitHubIcon from "@mui/icons-material/GitHub";
 
 function Footer() {
@@ -40,20 +40,15 @@ function Footer() {
       </Typography>
 
       <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
-        <Link
-          href="https://github.com/твій-нікнейм"
-          target="_blank"
-          rel="noopener noreferrer"
-          underline="hover"
+        <Typography
           sx={{
             fontFamily: "'Space Mono', monospace",
             fontSize: "12px",
             color: "text.secondary",
-            "&:hover": { color: "secondary.main" },
           }}
         >
           АВТОР: Жученко Давід
-        </Link>
+        </Typography>
 
         <IconButton
           component="a"
@@ -65,11 +60,11 @@ function Footer() {
             color: "text.secondary",
             border: "1px solid",
             borderColor: "divider",
-            borderRadius: 0, 
+            borderRadius: 0,
             "&:hover": {
               color: "secondary.main",
               borderColor: "secondary.main",
-              boxShadow: "0 0 16px rgba(38,240,233,0.4)", 
+              boxShadow: "0 0 16px rgba(38,240,233,0.4)",
             },
           }}
         >
