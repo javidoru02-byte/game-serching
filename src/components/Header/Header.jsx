@@ -30,16 +30,6 @@ function Header() {
 
       <Box sx={{ display: "flex", alignItems: "center", gap: 3 }}>
         <Button
-          sx={{
-            fontFamily: "'Space Mono', monospace",
-            color: "text.primary",
-            "&:hover": { color: "primary.main", bgcolor: "transparent" },
-          }}
-        >
-          Меню
-        </Button>
-
-        <Button
           variant="outlined"
           color="primary"
           sx={{ fontFamily: "'Space Mono', monospace" }}

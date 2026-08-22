@@ -18,7 +18,7 @@ function App() {
           <Route path="/" element={<Main />} />
           <Route path="/news" element={<News />} />
           <Route path="/liked" element={<Liked />} />
-          <Route path="/serch" element={<Search />} />
+          <Route path="/search" element={<Search />} />
         </Routes>
         <Footer />
       </div>
