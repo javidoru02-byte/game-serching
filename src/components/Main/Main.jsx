@@ -1,10 +1,7 @@
-import Menu from "../Menu/Menu";
-
 function Main() {
   return (
-    <main className="mainLayout">
-      <Menu />
-      <p className="pipi">main</p>
+    <main>
+      <p>тут має бути мейн але поки тут пусто як і в голові розробника</p>
     </main>
   );
 }
