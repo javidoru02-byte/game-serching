@@ -1,10 +1,9 @@
-
-import Menu from "../Menu/Menu"
+import Menu from "../Menu/Menu";
 
 function Main() {
   return (
     <main className="mainLayout">
-      <Menu/>
+      <Menu />
       <p className="pipi">main</p>
     </main>
   );
