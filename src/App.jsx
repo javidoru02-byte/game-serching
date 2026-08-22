@@ -1,18 +1,28 @@
 import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Footer from "./components/Footer/Footer";
 import Header from "./components/Header/Header";
+import Menu from "./components/Menu/Menu";
 import Main from "./components/Main/Main";
-import Menu from "../Menu/Menu";
+import News from "./components/News/News";
+import Search from "./components/Search/Search";
+import Liked from "./components/Liked/Liked";
 
 function App() {
   return (
-    <div className="app">
-      <Header />
-      <Menu />
-
-      <Main />
-      <Footer />
-    </div>
+    <BrowserRouter>
+      <div className="app">
+        <Header />
+        <Menu />
+        <Routes>
+          <Route path="/" element={<Main />} />
+          <Route path="/news" element={<News />} />
+          <Route path="/liked" element={<Liked />} />
+          <Route path="/serch" element={<Search />} />
+        </Routes>
+        <Footer />
+      </div>
+    </BrowserRouter>
   );
 }
 
