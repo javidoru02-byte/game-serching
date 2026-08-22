@@ -1,4 +1,4 @@
-import "./Main.css";
+
 import Menu from "../Menu/Menu"
 
 function Main() {
