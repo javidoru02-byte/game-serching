@@ -21,7 +21,7 @@ function Footer() {
         variant="body2"
         sx={{
           fontFamily: "'Space Mono', monospace",
-          fontSize: "12px",
+          fontSize: "18px",
           color: "text.secondary",
         }}
       >
@@ -32,7 +32,7 @@ function Footer() {
         variant="body2"
         sx={{
           fontFamily: "'Space Mono', monospace",
-          fontSize: "12px",
+          fontSize: "18px",
           color: "text.secondary",
         }}
       >
@@ -43,7 +43,7 @@ function Footer() {
         <Typography
           sx={{
             fontFamily: "'Space Mono', monospace",
-            fontSize: "12px",
+            fontSize: "18px",
             color: "text.secondary",
           }}
         >
