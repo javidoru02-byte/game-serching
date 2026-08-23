@@ -17,12 +17,12 @@ function Header() {
       }}
     >
       <Typography
-        variant="h6"
         component="div"
         sx={{
           fontFamily: "'Space Mono', monospace",
           fontWeight: 700,
           color: "secondary.main",
+          fontSize: "35px",
         }}
       >
         Gamers C.
@@ -32,7 +32,7 @@ function Header() {
         <Button
           variant="outlined"
           color="primary"
-          sx={{ fontFamily: "'Space Mono', monospace" }}
+          sx={{ fontFamily: "'Space Mono', monospace", fontSize: "25px" }}
         >
           Авторизація
         </Button>

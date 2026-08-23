@@ -1,5 +1,6 @@
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Box } from "@mui/material";
 import Footer from "./components/Footer/Footer";
 import Header from "./components/Header/Header";
 import Menu from "./components/Menu/Menu";
@@ -11,7 +12,13 @@ import Liked from "./components/Liked/Liked";
 function App() {
   return (
     <BrowserRouter>
-      <div className="app">
+      <Box
+        sx={{
+          display: "flex",
+          flexDirection: "column",
+          minHeight: "100vh",
+        }}
+      >
         <Header />
         <Menu />
         <Routes>
@@ -21,7 +28,7 @@ function App() {
           <Route path="/search" element={<Search />} />
         </Routes>
         <Footer />
-      </div>
+      </Box>
     </BrowserRouter>
   );
 }
