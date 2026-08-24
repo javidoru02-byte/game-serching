@@ -8,6 +8,7 @@ import Main from "./components/Main/Main";
 import News from "./components/News/News";
 import Search from "./components/Search/Search";
 import Liked from "./components/Liked/Liked";
+import GameDetails from "./components/GameDetails/GameDetails"
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
           <Route path="/news" element={<News />} />
           <Route path="/liked" element={<Liked />} />
           <Route path="/search" element={<Search />} />
+          <Route path="/game/:id" element={<GameDetails />} />
         </Routes>
         <Footer />
       </Box>
